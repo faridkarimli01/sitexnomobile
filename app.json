@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "AI Edu Lab",
+    "slug": "ai-edu-lab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0F1A",
+    "splash": {
+      "backgroundColor": "#0B0F1A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aiedulab.app"
+    },
+    "android": {
+      "package": "com.aiedulab.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F1A"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
